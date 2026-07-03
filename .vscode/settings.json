@@ -1,0 +1,8 @@
+{
+    "liveServer.settings.port": 5501,
+    "codesnap.watermark": "Professor Flávio Ricardo",
+    "codesnap.gradient": "linear-gradient(135deg, #47daff 0%, #0a0a0a 100%)",
+    "codesnap.roundedCorners": 16,
+    "codesnap.enableTilt": true,
+    "codesnap.boxShadow": "0 16px 32px rgba(0,0,0,0.5)"
+}
